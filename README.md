@@ -1,6 +1,6 @@
 # DGCNet: Dynamic Global Convolution Network for DOA Estimation (IEEE Transactions on Cognitive Communications and Networking)
 
-This repository contains the official implementation of **DGCNet**, a deep learning framework designed for high-precision Direction of Arrival (DOA) estimation.
+This repository contains the official implementation of **DGCNet**, a deep learning framework designed for high-precision Direction of Arrival (DOA) estimation, and **the paper has been accepted for publication on IEEE Transactions on Cognitive Communications and Networking**.
 
 The method leverages **Dynamic Global Convolutions** to capture both local details and global context from covariance matrices. It employs a novel **Pre-training & Fine-tuning** strategy coupled with **Weighted Interpolation** to achieve robust, off-grid DOA estimation, even under challenging conditions (low SNR, few snapshots).
 
@@ -143,8 +143,8 @@ Estimate: [-48.48, -34.12, -13.98, -0.89, 10.92, 27.05, 44.11]
   journal={IEEE Transactions on Cognitive Communications and Networking}, 
   title={DGCNet: A Deep Learning-Based Method for DOA Estimation via Dynamic Global Convolution}, 
   year={2026},
-  volume={},
+  volume={12},
   number={},
-  pages={1-1},
+  pages={13636-13652},
   keywords={Direction-of-arrival (DOA) estimation;array signal processing;deep learning;fine-tuning;off-grid estimation},
   doi={10.1109/TCCN.2026.3755099}}
